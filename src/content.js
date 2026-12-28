@@ -133,18 +133,5 @@ export const research = [
 export const about = {
   words: ['Engineer.', 'Builder.', 'Learner.'],
   text: 'I am interested in practical AI and in using it to deliver value to society. I started in mechanical engineering, learned C at Hive Helsinki, and now build AI agents.',
-  education: [
-    { label: '2024 – 2025', text: 'MSc in Information Networks, Aalto University. Major in Software Engineering and Architectures, minor in Computer Science.' },
-    { label: '2024', text: 'Hive Helsinki, peer-to-peer software development programme.' },
-    { label: '2023 – 2024', text: "Master's studies in Mechanical Engineering, Aalto University, before transferring to Information Networks." },
-    { label: '2017 – 2021', text: 'BEng (Hons) in Mechanical Engineering, University of Nottingham, Ningbo and UK campuses.' },
-  ],
-  skills: [
-    { label: 'Agents', text: 'Function calling, agentic RAG, MCP, LangChain, Claude API, OpenAI-compatible APIs, Ollama' },
-    { label: 'Backend', text: 'Python, C, FastAPI, Flask, asyncio, Pydantic' },
-    { label: 'Data', text: 'SQL, PostgreSQL, pgvector, SQLite, Databricks SQL' },
-    { label: 'Frontend', text: 'TypeScript, JavaScript, React, server-sent events' },
-    { label: 'Tools', text: 'Git, Docker Compose, Unix, Vercel, Railway' },
-  ],
-  interests: [],
+  hobbies: ['Tennis', 'Downhill skiing', 'Sim racing', 'Photography', 'Poker', 'Reading'],
 };

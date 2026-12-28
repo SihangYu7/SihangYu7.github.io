@@ -24,6 +24,14 @@ export const links = [
 // `text` accepts [label](url) links.
 export const recent = [
   {
+    date: '2026-12-28',
+    text: 'Built [AI Team Kit](https://github.com/SihangYu7/ai-team-kit), a workflow where Claude plans and reviews while a local Qwen model on my RTX 5090 writes the code, averaging about 590 tokens per second in Basalt.',
+  },
+  {
+    date: '2026-12-01',
+    text: 'Started running AI models locally on an RTX 5090, including building AI video generation workflows in ComfyUI and exploring AI orchestration.',
+  },
+  {
     date: '2026-01-29',
     text: 'Put the [Sales Insights Agent](https://sales-insights-agent.vercel.app) online.',
   },
@@ -37,11 +45,11 @@ export const recent = [
   },
   {
     date: '2024',
-    text: 'Won 2nd place in the Sitra challenge at [Junction](https://www.hackjunction.com/) 2024 with EyeDentity.',
+    text: 'Won 2nd place in the Sitra challenge at [Junction](https://www.hackjunction.com/) 2024 with EyeDentity. [Demo](https://eyedentity-hazel.vercel.app/) · [Code](https://github.com/James-Leste/eyedentity)',
   },
   {
     date: '2023',
-    text: 'Won 3rd place in the Veikkaus challenge at Junction 2023 with a WebGPU particle simulation.',
+    text: 'Won 3rd place in the Veikkaus challenge at Junction 2023 with a WebGPU particle simulation. [Demo](https://iqiz.dev/webgpu-particle-simulator/) · [Code](https://github.com/James-Leste/webgpu-particle-simulator)',
   },
 ];
 

@@ -86,6 +86,14 @@ export const research = [
 export const building = [
   {
     year: '2026',
+    title: 'AI Team Kit',
+    kind: 'AI agent',
+    description:
+      'Built a multi-agent AI coding workflow in which Claude, a cloud-based LLM, plans tasks and reviews code, while a Node.js dispatcher hands the coding work to the OpenCode agent, powered by a Qwen model served locally through Basalt on an RTX 5090, with acceptance tests and a rework loop to control code quality.',
+    links: [{ label: 'Code', href: 'https://github.com/SihangYu7/ai-team-kit' }],
+  },
+  {
+    year: '2026',
     title: 'KamaClaude',
     kind: 'AI agent',
     description:

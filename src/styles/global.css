@@ -114,6 +114,12 @@ h1 em { color: var(--accent); }
 .section > .label { position: sticky; top: calc(var(--header) + 24px); align-self: start; }
 .section-body, .about > div { max-width: 860px; }
 
+.recent-window.scrolls {
+  position: relative; overflow-y: auto;
+  margin-inline: -8px; padding-inline: 8px;
+  scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  mask-image: linear-gradient(to bottom, transparent, #000 var(--fade-top, 0px), #000 calc(100% - var(--fade-bottom, 0px)), transparent);
+}
 .recent li { display: grid; grid-template-columns: 8rem 1fr; gap: 24px; padding: 14px 0; }
 .recent li:first-child { padding-top: 6px; }
 time, .year { font: 400 0.875rem/1.9 var(--mono); color: var(--muted); }
@@ -167,4 +173,5 @@ time, .year { font: 400 0.875rem/1.9 var(--mono); color: var(--muted); }
   .hero-foot { align-items: start; flex-direction: column; }
   .facts div { grid-template-columns: 6rem 1fr; gap: 16px; }
 }
+@media print { .recent-window.scrolls { max-height: none !important; mask-image: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

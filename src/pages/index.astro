@@ -8,6 +8,7 @@ import { profile, links, recent, research, building, about } from '../content.js
 import { inline } from '../lib/text.js';
 import Section from '../components/Section.astro';
 import Links from '../components/Links.astro';
+import Recent from '../components/Recent.astro';
 import SunPath from '../components/SunPath.astro';
 
 const name = `${profile.first} ${profile.last}`;
@@ -64,11 +65,7 @@ const updated = now.toLocaleDateString('en-GB', { month: 'long', year: 'numeric'
       </div>
 
       <Section id="recent" title="Recent">
-        <ol class="recent">
-          {recent.map((r) => (
-            <li><time datetime={r.date}>{r.date}</time><p set:html={inline(r.text)} /></li>
-          ))}
-        </ol>
+        <Recent items={recent} />
       </Section>
 
       <Section id="building" title="Building">

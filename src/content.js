@@ -21,6 +21,7 @@ export const links = [
   { label: 'Email', href: 'mailto:sihang.yu1@gmail.com' },
 ];
 
+// Sorted by date on the page, newest first. The newest five show; older ones scroll.
 // `text` accepts [label](url) links.
 export const recent = [
   {

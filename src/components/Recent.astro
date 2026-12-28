@@ -1,0 +1,47 @@
+---
+import { inline } from '../lib/text.js';
+
+const { items } = Astro.props;
+const sorted = [...items].sort((a, b) => b.date.localeCompare(a.date));
+---
+<div class="recent-window">
+  <ol class="recent">
+    {sorted.map((r) => (
+      <li><time datetime={r.date}>{r.date}</time><p set:html={inline(r.text)} /></li>
+    ))}
+  </ol>
+</div>
+
+<script>
+  // Shows the newest entries in full; older ones scroll inside the window.
+  // Without JavaScript the whole list is simply visible.
+  const VISIBLE = 5;
+  const PEEK = 44; // how much of the next entry shows, in px
+  const FADE = 56; // height of the faded edge, in px
+
+  const box = document.querySelector<HTMLElement>('.recent-window')!;
+  const list = box.querySelector<HTMLElement>('.recent')!;
+
+  const fade = () => {
+    const below = box.scrollHeight - box.clientHeight - box.scrollTop;
+    box.style.setProperty('--fade-top', `${Math.max(0, Math.min(FADE, box.scrollTop))}px`);
+    box.style.setProperty('--fade-bottom', `${Math.max(0, Math.min(FADE, below))}px`);
+  };
+
+  const fit = () => {
+    const next = list.children[VISIBLE] as HTMLElement | undefined;
+    if (!next) return;
+    box.style.maxHeight = `${next.offsetTop + PEEK}px`;
+    fade();
+  };
+
+  if (list.children.length > VISIBLE) {
+    box.tabIndex = 0;
+    box.setAttribute('role', 'region');
+    box.setAttribute('aria-label', 'Recent updates, scroll for older ones');
+    box.classList.add('scrolls');
+    box.addEventListener('scroll', fade, { passive: true });
+    new ResizeObserver(fit).observe(list);
+    fit();
+  }
+</script>

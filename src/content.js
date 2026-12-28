@@ -132,6 +132,5 @@ export const research = [
 
 export const about = {
   words: ['Engineer.', 'Builder.', 'Learner.'],
-  text: 'I am interested in practical AI and in using it to deliver value to society. I started in mechanical engineering, learned C at Hive Helsinki, and now build AI agents.',
   hobbies: ['Tennis', 'Downhill skiing', 'Sim racing', 'Photography', 'Poker', 'Reading'],
 };

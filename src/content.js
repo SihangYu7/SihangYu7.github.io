@@ -45,44 +45,6 @@ export const recent = [
   },
 ];
 
-export const research = [
-  {
-    venue: "Aalto University · Master's thesis, 2025",
-    title: 'Exploring Human-AI Interaction in Low-Code Development',
-    href: 'https://www.finna.fi/Record/aaltodoc.123456789_142226',
-    description:
-      'I built an interactive prompt guide for a low-code development tool and refined it through scenario walkthroughs and pilot sessions. A think-aloud study then showed four interaction patterns, based on prompt quality and on whether people explored the interface or asked the AI for help first.',
-    tags: ['React', 'TypeScript', 'Llama 3', 'Ollama', 'Think-aloud study'],
-    stats: [
-      { value: '12', label: 'study participants' },
-      { value: '4', label: 'interaction patterns' },
-    ],
-    links: [
-      { label: 'Thesis', href: 'https://www.finna.fi/Record/aaltodoc.123456789_142226' },
-      { label: 'Demo', href: 'https://interactive-prototype-v6.vercel.app' },
-      { label: 'Code', href: 'https://github.com/SihangYu7/LCD-AI-Prototype' },
-    ],
-  },
-  {
-    venue: 'Aalto University · Spring 2025',
-    title: 'Research Project with Hetki',
-    href: '',
-    description:
-      'In a team of three, I designed surveys, interviewed HR staff and executives, and coded the transcripts.',
-    tags: ['Survey design', 'Interviews', 'Qualitative coding'],
-    links: [],
-  },
-  {
-    venue: 'Aalto Career Design Lab · Autumn 2024',
-    title: 'Societal Design Project',
-    href: '',
-    description:
-      'I designed an MVP to engage chemical engineering students, using interviews and Lean Startup methods.',
-    tags: ['User interviews', 'Lean Startup', 'MVP design'],
-    links: [],
-  },
-];
-
 export const building = [
   {
     year: '2026',
@@ -119,27 +81,43 @@ export const building = [
       { label: 'Code', href: 'https://github.com/SihangYu7/sales-insights-agent' },
     ],
   },
+];
+
+export const research = [
   {
-    year: '2024',
-    title: 'EyeDentity',
-    kind: 'Hackathon',
+    venue: "Aalto University · Master's thesis, 2025",
+    title: 'Exploring Human-AI Interaction in Low-Code Development',
+    href: 'https://www.finna.fi/Record/aaltodoc.123456789_142226',
     description:
-      'A gaze-tracking plugin that verifies human participation and tracks progress in online voting. I was product manager in a team of three. 2nd place, Sitra challenge, Junction 2024.',
+      'I built an interactive prompt guide for a low-code development tool and refined it through scenario walkthroughs and pilot sessions. A think-aloud study then showed four interaction patterns, based on prompt quality and on whether people explored the interface or asked the AI for help first.',
+    tags: ['React', 'TypeScript', 'Llama 3', 'Ollama', 'Think-aloud study'],
+    stats: [
+      { value: '12', label: 'study participants' },
+      { value: '4', label: 'interaction patterns' },
+    ],
     links: [
-      { label: 'Demo', href: 'https://eyedentity-hazel.vercel.app' },
-      { label: 'Code', href: 'https://github.com/James-Leste/eyedentity' },
+      { label: 'Thesis', href: 'https://www.finna.fi/Record/aaltodoc.123456789_142226' },
+      { label: 'Demo', href: 'https://interactive-prototype-v6.vercel.app' },
+      { label: 'Code', href: 'https://github.com/SihangYu7/LCD-AI-Prototype' },
     ],
   },
   {
-    year: '2023',
-    title: 'WebGPU Particle Simulation',
-    kind: 'Hackathon',
+    venue: 'Aalto University · Spring 2025',
+    title: 'Research Project with Hetki',
+    href: '',
     description:
-      'An interactive particle simulation. As product manager in a team of two, I defined its performance benchmarks. 3rd place, Veikkaus challenge, and top five overall at Junction 2023.',
-    links: [
-      { label: 'Demo', href: 'https://iqiz.dev/webgpu-particle-simulator/' },
-      { label: 'Code', href: 'https://github.com/James-Leste/webgpu-particle-simulator' },
-    ],
+      'In a team of three, I designed surveys, interviewed HR staff and executives, and coded the transcripts.',
+    tags: ['Survey design', 'Interviews', 'Qualitative coding'],
+    links: [],
+  },
+  {
+    venue: 'Aalto Career Design Lab · Autumn 2024',
+    title: 'Societal Design Project',
+    href: '',
+    description:
+      'I designed an MVP to engage chemical engineering students, using interviews and Lean Startup methods.',
+    tags: ['User interviews', 'Lean Startup', 'MVP design'],
+    links: [],
   },
 ];
 

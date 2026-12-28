@@ -11,7 +11,7 @@ import Links from '../components/Links.astro';
 import SunPath from '../components/SunPath.astro';
 
 const name = `${profile.first} ${profile.last}`;
-const nav = ['Recent', 'Research', 'Building', 'About'];
+const nav = ['Recent', 'Building', 'Research', 'About'];
 const now = new Date();
 const updated = now.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'Europe/Helsinki' });
 ---
@@ -71,6 +71,20 @@ const updated = now.toLocaleDateString('en-GB', { month: 'long', year: 'numeric'
         </ol>
       </Section>
 
+      <Section id="building" title="Building">
+        {building.map((b) => (
+          <article class="entry project">
+            <p class="year">{b.year}</p>
+            <div>
+              <h3>{b.title}</h3>
+              <p class="desc">{b.description}</p>
+              <Links links={b.links} of={b.title} />
+            </div>
+            <p class="kind">{b.kind}</p>
+          </article>
+        ))}
+      </Section>
+
       <Section id="research" title="Research">
         {research.map((r) => (
           <article class="entry">
@@ -84,20 +98,6 @@ const updated = now.toLocaleDateString('en-GB', { month: 'long', year: 'numeric'
             )}
             <p class="tags">{r.tags.join(', ')}</p>
             <Links links={r.links} of={r.title} />
-          </article>
-        ))}
-      </Section>
-
-      <Section id="building" title="Building">
-        {building.map((b) => (
-          <article class="entry project">
-            <p class="year">{b.year}</p>
-            <div>
-              <h3>{b.title}</h3>
-              <p class="desc">{b.description}</p>
-              <Links links={b.links} of={b.title} />
-            </div>
-            <p class="kind">{b.kind}</p>
           </article>
         ))}
       </Section>
